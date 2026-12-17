@@ -694,7 +694,7 @@
                     return false;
                 }
 
-                $base_url = '/sdmPolnest/admin';
+                $base_url = '/admin';
             ?>
             <div class="menu-section">
                 <div class="menu-section-title">Menu Utama</div>

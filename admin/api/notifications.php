@@ -437,32 +437,32 @@ if (isset($_GET['action']) && $_GET['action'] === 'load') {
             'verifikasi_pegawai' => [
                 'type' => 'lamaran',
                 'priority' => 'warning',
-                'url' => '/sdmPolnest/admin/manajemenrec/manajemenrec.php'
+                'url' => '/admin/manajemenrec/manajemenrec.php'
             ],
             'kontrak_habis' => [
                 'type' => 'kontrak',
                 'priority' => 'danger',
-                'url' => '/sdmPolnest/admin/administrasi/administrasiKepegawaian.php'
+                'url' => '/admin/administrasi/administrasiKepegawaian.php'
             ],
             'pengajuan_studi' => [
                 'type' => 'studi',
                 'priority' => 'info',
-                'url' => '/sdmPolnest/admin/pengembanganSdm/indexpengembangan-sdm.php'
+                'url' => '/admin/pengembanganSDM/pengembangan-sdm.php'
             ],
             'sertifikasi_dosen' => [
                 'type' => 'sertifikasi',
                 'priority' => 'info',
-                'url' => '/sdmPolnest/admin/sertifikasi/sertifikasi-dosen.php'
+                'url' => '/admin/sertifikasi/sertifikasi-dosen.php'
             ],
             'dokumen_pegawai' => [
                 'type' => 'dokumen',
                 'priority' => 'warning',
-                'url' => '/sdmPolnest/admin/administrasi/administrasiKepegawaian.php'
+                'url' => '/admin/administrasi/administrasiKepegawaian.php'
             ],
             'penilaian_kinerja' => [
                 'type' => 'kinerja',
                 'priority' => 'info',
-                'url' => '/sdmPolnest/admin/penilaian/penilaianKinerja.php'
+                'url' => '/admin/penilaian/penilaianKinerja.php'
             ]
         ];
         
